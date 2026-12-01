@@ -24,7 +24,7 @@
   "tv_url": "https://video11.logicahost.com.br/interativafm01/interativafm01/chunklist_w1032489035.m3u8",
   "tv_label": "TV Ao Vivo",
 
-  "enable_live_badge": false,
+  "enable_live_badge": true,
 
   "banners": [
     {
@@ -32,15 +32,15 @@
       "subtitle": "Clique e fale no WhatsApp",
       "bg_color": "#FDCB03",
       "text_color": "#000000",
-      "image_url": "https://i.postimg.cc/BbNMY9ms/f2.jpg",
-      "click_url": "https://api.whatsapp.com/send?phone=5588982230748 "
+      "image_url": "https://i.postimg.cc/NFhfkD7S/aabc97af-ce7c-46f5-bd78-e77c8e95aed4.jpg",
+      "click_url": " "
     },
     {
       "title": "PATROCINADOR 2",
       "subtitle": "Clique e fale no WhatsApp",
       "bg_color": "#FDCB03",
       "text_color": "#000000",
-      "image_url": "https://i.postimg.cc/L5vNCKx2/3.jpg",
+      "image_url": "https://i.postimg.cc/tJRvwQ50/026f526c-5ec4-4603-90de-cf6a975956bb.jpg",
       "click_url": ""
     },
     {
@@ -48,15 +48,15 @@
       "subtitle": "Clique e fale no WhatsApp",
       "bg_color": "#FDCB03",
       "text_color": "#000000",
-      "image_url": "https://i.postimg.cc/rsgQnXfL/4.jpg",
-      "click_url": "https://api.whatsapp.com/send?phone=558896571333"
+      "image_url": "https://i.postimg.cc/k4QLLydP/5f622e54-f6f0-440f-886b-104b2a4174bb.jpg",
+      "click_url": "https://api.whatsapp.com/send?phone=55"
     },
     {
       "title": "PATROCINADOR 4",
       "subtitle": "Clique e fale no WhatsApp",
       "bg_color": "#FDCB03",
       "text_color": "#000000",
-      "image_url": "https://i.postimg.cc/2yT2cR2t/5.jpg",
+      "image_url": "https://i.postimg.cc/Lszys6QF/afc8e03a-ff2f-4c83-89fe-c4988243ac68.jpg",
       "click_url": ""
     },
     {
